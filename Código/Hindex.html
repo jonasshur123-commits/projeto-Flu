@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Atleta | Nome do Atleta</title>
+    <link rel="stylesheet" href="../Código/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Luiz Felipe <span></span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#estatisticas">Estatísticas</a></li>
+                <li><a href="#conquistas">Conquistas</a></li>
+                <li><a href="#midia">Mídia</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Atleta Profissional de Badminton</h2>
+                <p>Determinação, disciplina e busca constante pela alta performance.</p>
+                <a href="#contato" class="btn-primary">Fale Comigo / Patrocínios</a>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-container">
+                <div class="sobre-texto">
+                    <p>Olá! Sou Luiz, atleta de Badminton natural de Teresina/PI. Minha jornada no esporte começou aos [Idade] anos e, desde então, venho dedicando minha vida aos treinos de alta performance e competições nacionais e internacionais.</p>
+                    <p>Atualmente represento a equipe/clube IFPI e busco constantemente superar meus limites, levando a bandeira do esporte com ética, foco e dedicação total.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="estatisticas">
+            <h2>Dados & Estatísticas</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Idade</h3>
+                    <p> 17 anos</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Altura / Peso</h3>
+                    <p>[1,65 m] / [59 kg]</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Vitórias/Pódios</h3>
+                    <p>[+45]</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Modalidade</h3>
+                    <p>Simples</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="conquistas">
+            <h2>Principais Títulos</h2>
+            <ul class="lista-titulos">
+                <li>
+                    <strong>2025</strong> - Campeão(ã) do Torneio Nacional de [Nome do Evento]
+                </li>
+                <li>
+                    <strong>2024</strong> - Medalha de Prata nos Jogos Sul-Americanos
+                </li>
+                <li>
+                    <strong>2023</strong> - Revelação do Ano na Federação de [Nome da Federação]
+                </li>
+            </ul>
+        </section>
+
+        <section id="midia">
+            <h2>Galeria & Highlights</h2>
+            <p>Confira alguns dos melhores momentos em competições e treinos:</p>
+            <div class="galeria-grid">
+                <div class="midia-item"><img src="../Assets/f1.jpeg" alt="Treino"></div>
+                <div class="midia-item"><img src="../Assets/f2.jpeg" alt="Competição"></div>
+                <div class="midia-item"><img src="https://via.placeholder.com/300x200" alt="Pódio"></div>
+            </div>
+        </section>
+
+        <section id="patrocinadores">
+            <h2>Parceiros & Patrocinadores</h2>
+            <div class="logos-patrocinadores">
+                <p>Orgulho em representar marcas que acreditam no esporte.</p>
+                <div class="logos-grid">
+                    <span><img src="f1.png"></span>
+                    <span>[Logo Marca B]</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato & Parcerias</h2>
+            <p>Interessado em patrocínio, licenciamento de marca ou presença em eventos? Envie uma mensagem!</p>
+            
+            <div id="mensagem-status"></div>
+
+            <form id="form-contato" action="#" method="POST">
+                <label for="nome">Nome / Empresa:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome ou nome da empresa" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                <label for="proposta">Mensagem / Proposta:</label>
+                <textarea id="proposta" name="proposta" placeholder="Descreva brevemente o motivo do contato..." required></textarea>
+
+                <button type="submit" class="btn-submit">Enviar Proposta</button>
+            </form>
+        </section>
+    </main>
+  <footer>
+        <p>&copy; 2026 Nome Do Atleta. Todos os direitos reservados. | Desenvolvido para Alta Performance.</p>
+    </footer>
+    <script src="../Código/script.js"></script>
+</body>
+</html>
